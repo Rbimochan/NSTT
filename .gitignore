@@ -24,3 +24,11 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# AI-assistant process scaffolding (local only)
+.duo/
+start.md
+.claude/
+*dearclaude*
+*dearcursor*
+CODEX_INSTRUCTIONS.md
